@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"tantalo_menu_alternative_wav",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":9.795918,
+  "exportDir":"",
+  "name":"tantalo_menu_alternative_wav",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"tantalo_menu_alternative_wav.wav",
+  "volume":1.0,
+}

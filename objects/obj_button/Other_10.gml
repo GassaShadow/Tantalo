@@ -1,0 +1,1 @@
+audio_play_sound(Wallet_Close, 0, false);

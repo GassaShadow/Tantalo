@@ -54,5 +54,7 @@ The shop shows three random coins and rerolls after every bet.
 
 ## Credits
 
-- Game design, programming and art: **Gabriel Sales Dorea (Gassa)** · [Portfolio](https://gassashadow.vercel.app) · [GitHub](https://github.com/GassaShadow)
+- Game design and programming: **Gabriel Sales Dorea (Gassa)** · [Portfolio](https://gassashadow.vercel.app) · [GitHub](https://github.com/GassaShadow)
+- Art: **Gigiah** · [Portfolio](https://www.behance.net/giovanacabello)
+- Narrative Designer: **Jesler Steviano**
 - Sound effects: **Shapeforms Audio** (license in `datafiles/`).
